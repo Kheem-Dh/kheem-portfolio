@@ -11,6 +11,7 @@ Live site: [kheem-dh.github.io/kheem-portfolio](https://kheem-dh.github.io/kheem
 - Selected projects from Clinical Pearl and open source
 - Experience, education, skills and certifications
 - CV: `intro/Kheem_Parkash_Dharmani_CV.pdf`
+- Academic CV: `assets/pdf/Kheem_Parkash_Dharmani_CV.pdf`
 
 To show a photo, add `assets/img/profile.jpg` (square). Without it the page shows the initials "KD".
 
